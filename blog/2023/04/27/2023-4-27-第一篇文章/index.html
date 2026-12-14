@@ -231,7 +231,7 @@ document.addEventListener('pjax:send', () => {
   const init = () => {
     twikoo.init(Object.assign({
       el: '#twikoo-wrap',
-      envId: 'https://twikoo-api-hjln.vercel.app/',
+      envId: 'https://comments.yichenguo0904.com/',
       region: '',
       onCommentLoaded: function () {
         btf.loadLightbox(document.querySelectorAll('#twikoo .tk-content img:not(.tk-owo-emotion)'))
@@ -243,7 +243,7 @@ document.addEventListener('pjax:send', () => {
     const countELement = document.getElementById('twikoo-count')
     if(!countELement) return
     twikoo.getCommentsCount({
-      envId: 'https://twikoo-api-hjln.vercel.app/',
+      envId: 'https://comments.yichenguo0904.com/',
       region: '',
       urls: [window.location.pathname],
       includeReply: false
@@ -260,11 +260,13 @@ document.addEventListener('pjax:send', () => {
   }
 
   const loadTwikoo = () => {
-    if (typeof twikoo === 'object') {
-      setTimeout(runFn,0)
-      return
-    } 
-    getScript('https://cdn.jsdelivr.net/npm/twikoo/dist/twikoo.all.min.js').then(runFn)
+    const root = document.getElementById("twikoo-wrap")
+    import("/assets/js/blog-comments.js").then(m => {
+      m.watchComments(root)
+      return m.loadClient()
+    }).then(() => {
+      if (root.isConnected) runFn()
+    }).catch(console.error)
   }
 
   if ('Twikoo' === 'Twikoo' || !true) {
