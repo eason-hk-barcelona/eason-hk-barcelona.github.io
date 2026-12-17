@@ -84,7 +84,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
         <a href="https://github.com/UCSB-AI/HarnessAudit">Code</a>
         <a href="https://huggingface.co/datasets/LCZZZZ/HarnessAudit">Dataset</a>
       </div>
-      <p class="publication-venue">ICLR 2027 · COLM 2026 WAB</p>
+      <p class="publication-venue">ICLR 2027</p>
       <p class="publication-featured"><a href="https://mp.weixin.qq.com/s/cSiVnwFO531w4ptK3Z4Viw">Featured by The Neuron and Synced (机器之心)</a></p>
       <p class="publication-authors">Chengzhi Liu*, <strong>Yichen Guo*</strong>, Yepeng Liu, Yuzhe Yang, Qianqi Yan, Xuandong Zhao, Wenyue Hua, Sheng Liu, Sharon Li, Yuheng Bu, Xin Eric Wang. (* Equal Contribution)</p>
     </div>
