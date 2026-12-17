@@ -33,7 +33,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
 <span class='anchor' id='news'></span>
 
 # News
-- *2026.12*: Auditing Agent Harness Safety was accepted to ICLR 2027.
+- *2026.12*: HarnessAudit was accepted to ICLR 2027.
 - *2026.09*: WorldMemArena was accepted to the NeurIPS 2026 Evaluations and Datasets Track.
 - *2026.09*: Started my Ph.D. at CUHK-Shenzhen.
 - *2026.08*: HarnessAudit was accepted to COLM 2026 WAB.
