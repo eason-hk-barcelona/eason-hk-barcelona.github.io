@@ -33,6 +33,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
 <span class='anchor' id='news'></span>
 
 # News
+- *2026.12*: Auditing Agent Harness Safety was accepted to ICLR 2027.
 - *2026.09*: WorldMemArena was accepted to the NeurIPS 2026 Evaluations and Datasets Track.
 - *2026.09*: Started my Ph.D. at CUHK-Shenzhen.
 - *2026.08*: HarnessAudit was accepted to COLM 2026 WAB.
@@ -83,7 +84,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
         <a href="https://github.com/UCSB-AI/HarnessAudit">Code</a>
         <a href="https://huggingface.co/datasets/LCZZZZ/HarnessAudit">Dataset</a>
       </div>
-      <p class="publication-venue">COLM 2026 WAB</p>
+      <p class="publication-venue">ICLR 2027 · COLM 2026 WAB</p>
       <p class="publication-featured"><a href="https://mp.weixin.qq.com/s/cSiVnwFO531w4ptK3Z4Viw">Featured by The Neuron and Synced (机器之心)</a></p>
       <p class="publication-authors">Chengzhi Liu*, <strong>Yichen Guo*</strong>, Yepeng Liu, Yuzhe Yang, Qianqi Yan, Xuandong Zhao, Wenyue Hua, Sheng Liu, Sharon Li, Yuheng Bu, Xin Eric Wang. (* Equal Contribution)</p>
     </div>
