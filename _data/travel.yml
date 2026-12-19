@@ -15,10 +15,20 @@
 - { name: Nanping, continent: Asia, lat: 26.64, lon: 118.18 }
 - { name: Hangzhou, continent: Asia, lat: 30.27, lon: 120.16 }
 - { name: Xi’an, continent: Asia, lat: 34.34, lon: 108.94 }
+- { name: Taiyuan, continent: Asia, lat: 37.87, lon: 112.55 }
 - { name: Wuhan, continent: Asia, lat: 30.59, lon: 114.31 }
 - { name: Anhui, continent: Asia, lat: 31.8, lon: 117.2 }
 - { name: Chengdu, continent: Asia, lat: 30.57, lon: 104.07 }
 - { name: Jiangxi, continent: Asia, lat: 27.6, lon: 115.7 }
+- { name: Xining, continent: Asia, lat: 36.62, lon: 101.78 }
+- { name: Qinghai Lake, continent: Asia, lat: 36.90, lon: 100.18 }
+- { name: Chaka Salt Lake, continent: Asia, lat: 36.70, lon: 99.11 }
+- { name: Dachaidan, continent: Asia, lat: 37.85, lon: 95.36 }
+- { name: Wusute Water Yadan Geopark, continent: Asia, lat: 37.62, lon: 93.75 }
+- { name: Dunhuang, continent: Asia, lat: 40.14, lon: 94.66 }
+- { name: Jiayuguan, continent: Asia, lat: 39.77, lon: 98.29 }
+- { name: Zhangye, continent: Asia, lat: 38.93, lon: 100.45 }
+- { name: Menyuan, continent: Asia, lat: 37.38, lon: 101.62 }
 - { name: Tokyo, continent: Asia, lat: 35.68, lon: 139.69 }
 - { name: Osaka, continent: Asia, lat: 34.69, lon: 135.50 }
 - { name: Nozawa Onsen, continent: Asia, lat: 36.92, lon: 138.45 }
