@@ -55,15 +55,11 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
   <ul class="news-list">
     <li>
       <time datetime="2026-05">2026.05</time>
-      <span>We released <a href="https://arxiv.org/abs/2605.29341">WorldMemArena</a> on arXiv.</span>
-    </li>
-    <li>
-      <time datetime="2026-05">2026.05</time>
-      <span>We released <a href="https://arxiv.org/abs/2605.14271">HarnessAudit</a> on arXiv.</span>
+      <span><a href="https://arxiv.org/abs/2605.29341">WorldMemArena</a> and <a href="https://arxiv.org/abs/2605.14271">HarnessAudit</a> are now on arXiv!</span>
     </li>
     <li>
       <time datetime="2026-04">2026.04</time>
-      <span>We released <a href="https://arxiv.org/abs/2604.13073">OmniTrace</a> on arXiv.</span>
+      <span><a href="https://arxiv.org/abs/2604.13073">OmniTrace</a> is now on arXiv!</span>
     </li>
   </ul>
 </details>
