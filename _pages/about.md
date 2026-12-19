@@ -30,16 +30,39 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
 
 [Google Scholar](https://scholar.google.com/citations?user=U-jbJ3wAAAAJ) / [LinkedIn](https://www.linkedin.com/in/eason-hk/) / [GitHub](https://github.com/eason-hk-barcelona)
 
-<span class='anchor' id='news'></span>
-
 # News
-- *2026.12*: HarnessAudit was accepted to ICLR 2027.
-- *2026.09*: WorldMemArena was accepted to the NeurIPS 2026 Evaluations and Datasets Track.
-- *2026.09*: Started my Ph.D. at CUHK-Shenzhen.
-- *2026.08*: HarnessAudit was accepted to COLM 2026 WAB.
-- *2026.05*: WorldMemArena is now available on arXiv.
-- *2026.05*: HarnessAudit is now available on arXiv.
-- *2026.04*: OmniTrace is now available on arXiv.
+
+<ul class="news-list">
+  <li>
+    <time datetime="2026-12">2026.12</time>
+    <span><a href="https://harnessaudit.github.io/">HarnessAudit</a> was accepted to <strong><em>ICLR&nbsp;2027</em></strong>.</span>
+  </li>
+  <li>
+    <time datetime="2026-09">2026.09</time>
+    <span><a href="https://worldmemarena-mem.github.io/">WorldMemArena</a> was accepted to <strong><em>NeurIPS 2026 (Evaluations and Datasets Track)</em></strong>.</span>
+  </li>
+  <li>
+    <time datetime="2026-09">2026.09</time>
+    <span>I started my Ph.D. at <a href="https://www.cuhk.edu.cn/en">CUHK-Shenzhen</a>.</span>
+  </li>
+</ul>
+<details class="news-archive">
+  <summary>Earlier news</summary>
+  <ul class="news-list">
+    <li>
+      <time datetime="2026-05">2026.05</time>
+      <span>We released <a href="https://arxiv.org/abs/2605.29341">WorldMemArena</a> on arXiv.</span>
+    </li>
+    <li>
+      <time datetime="2026-05">2026.05</time>
+      <span>We released <a href="https://arxiv.org/abs/2605.14271">HarnessAudit</a> on arXiv.</span>
+    </li>
+    <li>
+      <time datetime="2026-04">2026.04</time>
+      <span>We released <a href="https://arxiv.org/abs/2604.13073">OmniTrace</a> on arXiv.</span>
+    </li>
+  </ul>
+</details>
 
 <span class='anchor' id='publications'></span>
 
@@ -48,6 +71,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
 <div class="publication-list">
   <article class="publication-card">
     <div class="publication-thumb">
+      <span class="badge" aria-hidden="true">NeurIPS 2026</span>
       <img src="/images/publications/worldmemarena.png" alt="WorldMemArena overview">
     </div>
     <div class="publication-body">
@@ -62,7 +86,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
         <a href="https://github.com/UCSB-AI/WorldMemArena">Code</a>
         <a href="https://huggingface.co/datasets/LCZZZZ/WorldMemArena">Dataset</a>
       </div>
-      <p class="publication-venue">NeurIPS 2026 Evaluations and Datasets Track</p>
+      <p class="publication-venue"><strong>NeurIPS 2026 (Evaluations and Datasets Track)</strong></p>
       <p class="publication-featured"><a href="https://mp.weixin.qq.com/s/7_c6DYGS4pdlg_g8zTYOeA">Featured by The Neuron and Synced (机器之心)</a></p>
       <p class="publication-authors">Chengzhi Liu, Yuzhe Yang, Sophia Xiao Pu, Yepeng Liu, Lin Long, <strong>Yichen Guo</strong>, Nuo Chen, Zhaotian Weng, Elena Kochkina, Simerjot Kaur, Charese Smiley, Xiaomo Liu, James Zou, Sheng Liu, Yuheng Bu, Songyou Peng, Xin Eric Wang.</p>
     </div>
@@ -70,6 +94,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
 
   <article class="publication-card">
     <div class="publication-thumb">
+      <span class="badge" aria-hidden="true">ICLR 2027</span>
       <img src="/images/publications/harnessaudit.png" alt="HarnessAudit overview">
     </div>
     <div class="publication-body">
@@ -84,7 +109,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
         <a href="https://github.com/UCSB-AI/HarnessAudit">Code</a>
         <a href="https://huggingface.co/datasets/LCZZZZ/HarnessAudit">Dataset</a>
       </div>
-      <p class="publication-venue">ICLR 2027</p>
+      <p class="publication-venue"><strong>ICLR 2027</strong></p>
       <p class="publication-featured"><a href="https://mp.weixin.qq.com/s/cSiVnwFO531w4ptK3Z4Viw">Featured by The Neuron and Synced (机器之心)</a></p>
       <p class="publication-authors">Chengzhi Liu*, <strong>Yichen Guo*</strong>, Yepeng Liu, Yuzhe Yang, Qianqi Yan, Xuandong Zhao, Wenyue Hua, Sheng Liu, Sharon Li, Yuheng Bu, Xin Eric Wang. (* Equal Contribution)</p>
     </div>

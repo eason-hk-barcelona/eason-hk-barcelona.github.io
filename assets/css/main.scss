@@ -138,6 +138,67 @@
     }
 }
 
+.news-list {
+    margin: .85rem 0 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: grid;
+        grid-template-columns: 4rem 1fr;
+        align-items: baseline;
+        margin: 0;
+        line-height: 1.5;
+    }
+
+    time {
+        font-size: .85rem;
+        font-variant-numeric: tabular-nums;
+        color: #52606d;
+    }
+
+    li > span {
+        position: relative;
+        padding: 0 0 .7rem 1rem;
+        border-left: 1px solid #d5e1f0;
+    }
+
+    li:last-child > span {
+        padding-bottom: 0;
+        border-color: transparent;
+    }
+
+    li > span::before {
+        content: "";
+        position: absolute;
+        left: -4.5px;
+        top: calc(.75em - 4px);
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #2459a6;
+        box-shadow: 0 0 0 3px #eef4fc;
+    }
+
+    a {
+        font-weight: 600;
+    }
+
+    strong {
+        color: #202e43;
+    }
+}
+
+.news-archive summary {
+    display: list-item;
+    width: fit-content;
+    margin-top: .5rem;
+    padding: .25rem 0;
+    color: #1f5196;
+    font-size: .85rem;
+    cursor: pointer;
+}
+
 .publication-list {
     display: flex;
     flex-direction: column;
@@ -156,13 +217,14 @@
 }
 
 .publication-thumb {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    position: relative;
+    justify-self: center;
+    width: 100%;
+    max-width: 220px;
 
     img {
+        display: block;
         width: 100%;
-        max-width: 220px;
         height: 128px;
         object-fit: contain;
         border: 1px solid #cfd7df;
@@ -394,13 +456,8 @@
         column-gap: 1.05rem;
     }
 
-    .publication-thumb {
-        justify-content: flex-start;
-
-        img {
-            max-width: none;
-            height: 112px;
-        }
+    .publication-thumb img {
+        height: 112px;
     }
 
     .project-item {
@@ -434,15 +491,17 @@ h1:before, .anchor:before {
     margin-top: -$scroll_offset;
 }
 
-.badge {
-    padding-left: 1rem;
-    padding-right: 1rem;
+.publication-thumb .badge {
     position: absolute;
-    margin-top: .5em;
-    margin-left: -.5em;
+    top: -1em;
+    left: -.5em;
+    padding: .15em .8em;
+    border-radius: 2px;
     color: white;
     background-color: #00369f;
-    font-size: .8em;
+    font-size: .76rem;
+    font-weight: 700;
+    line-height: 1.4;
 }
 
 a,
