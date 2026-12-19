@@ -35,7 +35,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
 <ul class="news-list">
   <li>
     <time datetime="2026-12">2026.12</time>
-    <span><a href="https://harnessaudit.github.io/">HarnessAudit</a> was accepted to <strong><em>ICLR&nbsp;2027</em></strong>.</span>
+    <span>Two papers were accepted to <strong><em>ICLR&nbsp;2027</em></strong> &mdash; <a href="https://harnessaudit.github.io/">HarnessAudit</a> and <a href="https://openreview.net/forum?id=yhHaaucuGn">MSO-Bench</a>.</span>
   </li>
   <li>
     <time datetime="2026-09">2026.09</time>
