@@ -38,6 +38,8 @@
 - { name: Seoul, continent: Asia, lat: 37.57, lon: 126.98 }
 - { name: Singapore, continent: Asia, lat: 1.35, lon: 103.82 }
 - { name: Bali, continent: Asia, lat: -8.4, lon: 115.2 }
+- { name: Astana, continent: Asia, lat: 51.17, lon: 71.43 }
+- { name: Almaty, continent: Asia, lat: 43.24, lon: 76.94 }
 
 - { name: Seattle, continent: North America, lat: 47.61, lon: -122.33 }
 - { name: San Francisco, continent: North America, lat: 37.77, lon: -122.42 }
