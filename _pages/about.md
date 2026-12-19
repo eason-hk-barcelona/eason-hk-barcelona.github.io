@@ -38,6 +38,10 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
     <span>Two papers were accepted to <strong><em>ICLR&nbsp;2027</em></strong> &mdash; <a href="https://harnessaudit.github.io/">HarnessAudit</a> and <a href="https://openreview.net/forum?id=yhHaaucuGn">MSO-Bench</a>.</span>
   </li>
   <li>
+    <time datetime="2026-11">2026.11</time>
+    <span>I’ll be at <strong><em>NeurIPS&nbsp;2026</em></strong> in Sydney, Australia. See you there!</span>
+  </li>
+  <li>
     <time datetime="2026-09">2026.09</time>
     <span><a href="https://worldmemarena-mem.github.io/">WorldMemArena</a> was accepted to <strong><em>NeurIPS 2026 (Evaluations and Datasets Track)</em></strong>.</span>
   </li>
@@ -101,7 +105,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
       <h3><a href="https://harnessaudit.github.io/">Auditing Agent Harness Safety</a></h3>
       <div class="publication-keywords">
         <span>Agent Safety</span>
-        <span>Harness Auditing</span>
+        <span>Agent Harness</span>
       </div>
       <div class="publication-links">
         <a href="https://harnessaudit.github.io/">Website</a>
