@@ -6,7 +6,7 @@
   <details>
     <summary>
       <span class="travel-caption">Places I’ve visited &middot; {{ places.size }} destinations &middot; {{ continents.size }} continents</span>
-      <svg class="travel-map" width="100%" viewBox="-180 -90 360 180" aria-hidden="true" focusable="false">
+      <svg class="travel-map" width="85%" viewBox="-180 -90 360 180" aria-hidden="true" focusable="false">
         <image href="/images/travel-land.svg" x="-180" y="-90" width="360" height="180" />
         {% for place in places %}
           <circle cx="{{ place.lon }}" cy="{{ place.lat | times: -1 }}" r="4.3" fill="#1680ff" opacity=".16" />
