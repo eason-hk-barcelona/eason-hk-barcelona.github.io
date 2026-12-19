@@ -67,6 +67,9 @@
 - { name: Saipan, continent: Oceania, lat: 15.20, lon: 145.75 }
 
 - { name: London, continent: Europe, lat: 51.51, lon: -0.13 }
-- { name: Scotland, continent: Europe, lat: 56.9, lon: -4.1 }
+- { name: Manchester, continent: Europe, lat: 53.48, lon: -2.24 }
+- { name: Edinburgh, continent: Europe, lat: 55.95, lon: -3.19 }
+- { name: Oxford, continent: Europe, lat: 51.75, lon: -1.26 }
+- { name: Cambridge, continent: Europe, lat: 52.21, lon: 0.12 }
 
 - { name: Nairobi, continent: Africa, lat: -1.29, lon: 36.82 }
