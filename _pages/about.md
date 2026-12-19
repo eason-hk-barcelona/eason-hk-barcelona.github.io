@@ -200,7 +200,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
       </div>
       <div class="timeline-subtitle">Research Intern</div>
       <div class="timeline-meta">Advised by <a href="https://eric-xw.github.io/">Prof. Xin (Eric) Wang</a></div>
-      <div class="timeline-note">Multimodal agents, agent memory, harness safety, and generation-time attribution.</div>
+      <div class="timeline-note">Agentic, multimodal, and trustworthy AI.</div>
     </div>
   </div>
 
