@@ -35,7 +35,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
 <ul class="news-list">
   <li>
     <time datetime="2026-12">2026.12</time>
-    <span>Two papers were accepted to <strong><em>ICLR&nbsp;2027</em></strong> &mdash; <a href="https://harnessaudit.github.io/">HarnessAudit</a> and <a href="https://openreview.net/forum?id=yhHaaucuGn">MSO-Bench</a>.</span>
+    <span>Two papers were accepted to <strong><em>ICLR&nbsp;2027</em></strong> &mdash; <a href="https://arxiv.org/abs/2605.14271">HarnessAudit</a> and <a href="https://openreview.net/forum?id=yhHaaucuGn">MSO-Bench</a>.</span>
   </li>
   <li>
     <time datetime="2026-11">2026.11</time>
@@ -43,7 +43,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
   </li>
   <li>
     <time datetime="2026-09">2026.09</time>
-    <span><a href="https://worldmemarena-mem.github.io/">WorldMemArena</a> was accepted to <strong><em>NeurIPS 2026 (Evaluations and Datasets Track)</em></strong>.</span>
+    <span><a href="https://arxiv.org/abs/2605.29341">WorldMemArena</a> was accepted to <strong><em>NeurIPS 2026 (Evaluations and Datasets Track)</em></strong>.</span>
   </li>
   <li>
     <time datetime="2026-09">2026.09</time>
