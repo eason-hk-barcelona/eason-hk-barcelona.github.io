@@ -27,6 +27,10 @@ layout: compress
       </article>
     </div>
 
+    {% if page.url == '/' and site.data.travel %}
+      {% include travel-map.html %}
+    {% endif %}
+
     {% include scripts.html %}
 
   </body>

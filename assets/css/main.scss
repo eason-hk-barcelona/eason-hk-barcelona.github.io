@@ -529,3 +529,73 @@ a:active {
     fill: currentColor;
     vertical-align: -.125em;
 }
+
+.travel-footer {
+    max-width: 500px;
+    margin: 3rem auto 0;
+    padding: 0 1rem 1.5rem;
+    color: #687483;
+    text-align: center;
+
+    summary {
+        display: block;
+        list-style: none;
+        cursor: pointer;
+    }
+
+    summary::-webkit-details-marker {
+        display: none;
+    }
+
+    summary:focus:not(:focus-visible) {
+        outline: none;
+    }
+
+    summary:focus-visible {
+        outline: 2px solid #1f5fa8;
+        outline-offset: 3px;
+    }
+
+    .travel-caption {
+        font-size: .8rem;
+        font-weight: 600;
+    }
+
+    .travel-caption::after {
+        content: "";
+        display: inline-block;
+        width: .4em;
+        height: .4em;
+        margin: 0 0 .2em .6em;
+        border: solid currentColor;
+        border-width: 0 1.5px 1.5px 0;
+        transform: rotate(45deg);
+    }
+
+    details[open] .travel-caption::after {
+        margin-bottom: 0;
+        transform: rotate(225deg);
+    }
+
+    .travel-map {
+        display: block;
+        width: 100%;
+        margin: .5rem auto 1rem;
+    }
+
+    ul {
+        padding: 0;
+        list-style: none;
+        font-size: .84rem;
+        text-align: left;
+
+        span {
+            white-space: nowrap;
+        }
+    }
+
+    strong {
+        color: #35465e;
+        margin-right: .5em;
+    }
+}

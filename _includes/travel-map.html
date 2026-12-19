@@ -1,0 +1,30 @@
+{% assign places = site.data.travel %}
+{% assign continents = places | map: 'continent' | uniq %}
+<footer class="travel-footer" id="travel">
+  <details>
+    <summary>
+      <span class="travel-caption">Places I’ve visited &middot; {{ places.size }} destinations &middot; {{ continents.size }} continents</span>
+      <svg class="travel-map" viewBox="-180 -90 360 180" aria-hidden="true" focusable="false">
+        <image href="/images/travel-land.svg" x="-180" y="-90" width="360" height="180" />
+        {% for place in places %}
+          <circle cx="{{ place.lon }}" cy="{{ place.lat | times: -1 }}" r="4.3" fill="#1680ff" opacity=".16" />
+        {% endfor %}
+        {% for place in places %}
+          <circle cx="{{ place.lon }}" cy="{{ place.lat | times: -1 }}" r="2.1" fill="#087aff" stroke="#fff" stroke-width=".65">
+            <title>{{ place.name | escape }}</title>
+          </circle>
+        {% endfor %}
+      </svg>
+    </summary>
+    <ul>
+      {% for continent in continents %}
+        {% assign stops = places | where: 'continent', continent %}
+        <li>
+          <strong>{{ continent }}</strong>
+          {% for stop in stops %}<span>{{ stop.name | escape }}</span>{% unless forloop.last %} · {% endunless %}{% endfor %}
+        </li>
+      {% endfor %}
+    </ul>
+  </details>
+  <small>&copy; {{ site.time | date: '%Y' }} {{ site.author.name | escape }}</small>
+</footer>
