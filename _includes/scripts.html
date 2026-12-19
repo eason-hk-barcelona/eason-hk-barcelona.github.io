@@ -1,4 +1,6 @@
-<script src="assets/js/main.min.js"></script>
+{% if page.url != '/' or content contains 'show_paper_citations' or content contains 'total_cit' %}
+  <script src="assets/js/main.min.js"></script>
+  {% include fetch_google_scholar_stats.html %}
+{% endif %}
 
 {% include analytics.html %}
-{% include fetch_google_scholar_stats.html %}

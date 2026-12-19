@@ -15,8 +15,6 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<span class='anchor' id='about-me'></span>
-
 I am a first-year Ph.D. student at [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en), where I am fortunate to be co-advised by [Prof. Pinjia He](https://pinjiahe.github.io/) and [Prof. Wenxuan Wang](https://jarviswang94.github.io/).
 
 Before that, I conducted research with [UCSB AI](https://nlp.cs.ucsb.edu/people.html) during my exchange study at the [University of California, Santa Barbara](https://www.ucsb.edu/), advised by [Prof. Xin (Eric) Wang](https://eric-xw.github.io/). I received my B.Eng. in Computer Science and Technology from [Huazhong University of Science and Technology](https://english.hust.edu.cn/). I also interned at [ByteDance](https://www.bytedance.com/), where I worked on an internal Web IDE for machine learning workflows.
@@ -64,9 +62,8 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
   </ul>
 </details>
 
-<span class='anchor' id='publications'></span>
-
 # Publications & Preprints
+{: #publications}
 
 <div class="publication-list">
   <article class="publication-card">
@@ -136,8 +133,6 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
   </article>
 </div>
 
-<span class='anchor' id='projects'></span>
-
 # Projects
 
 <div class="project-list">
@@ -154,8 +149,6 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
     </div>
   </article>
 </div>
-
-<span class='anchor' id='education'></span>
 
 # Education
 
@@ -195,8 +188,6 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
   </div>
 </div>
 
-<span class='anchor' id='experience'></span>
-
 # Experience
 
 <div class="timeline-list">
@@ -226,8 +217,6 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
   </div>
 
 </div>
-
-<span class='anchor' id='honors'></span>
 
 # Honors
 
