@@ -32,6 +32,8 @@
 - { name: Seattle, continent: North America, lat: 47.61, lon: -122.33 }
 - { name: San Francisco, continent: North America, lat: 37.77, lon: -122.42 }
 - { name: San Jose, continent: North America, lat: 37.34, lon: -121.89 }
+- { name: Monterey, continent: North America, lat: 36.60, lon: -121.89 }
+- { name: Pinnacles National Park, continent: North America, lat: 36.48, lon: -121.18 }
 - { name: Los Angeles, continent: North America, lat: 34.05, lon: -118.24 }
 - { name: Santa Barbara, continent: North America, lat: 34.42, lon: -119.70 }
 - { name: Las Vegas, continent: North America, lat: 36.17, lon: -115.14 }
