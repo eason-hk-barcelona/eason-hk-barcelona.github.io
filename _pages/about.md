@@ -71,29 +71,6 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
 <div class="publication-list">
   <article class="publication-card">
     <div class="publication-thumb">
-      <span class="badge" aria-hidden="true">NeurIPS 2026</span>
-      <img src="/images/publications/worldmemarena.png" alt="WorldMemArena overview">
-    </div>
-    <div class="publication-body">
-      <h3><a href="https://worldmemarena-mem.github.io/">WorldMemArena: Evaluating Multimodal Agent Memory Through Action&ndash;World Interaction</a></h3>
-      <div class="publication-keywords">
-        <span>Agent Memory</span>
-        <span>Multimodal Agents</span>
-      </div>
-      <div class="publication-links">
-        <a href="https://worldmemarena-mem.github.io/">Website</a>
-        <a href="https://arxiv.org/abs/2605.29341">arXiv</a>
-        <a href="https://github.com/UCSB-AI/WorldMemArena">Code</a>
-        <a href="https://huggingface.co/datasets/LCZZZZ/WorldMemArena">Dataset</a>
-      </div>
-      <p class="publication-venue"><strong>NeurIPS 2026 (Evaluations and Datasets Track)</strong></p>
-      <p class="publication-featured"><a href="https://mp.weixin.qq.com/s/7_c6DYGS4pdlg_g8zTYOeA">Featured by The Neuron and Synced (机器之心)</a></p>
-      <p class="publication-authors">Chengzhi Liu, Yuzhe Yang, Sophia Xiao Pu, Yepeng Liu, Lin Long, <strong>Yichen Guo</strong>, Nuo Chen, Zhaotian Weng, Elena Kochkina, Simerjot Kaur, Charese Smiley, Xiaomo Liu, James Zou, Sheng Liu, Yuheng Bu, Songyou Peng, Xin Eric Wang.</p>
-    </div>
-  </article>
-
-  <article class="publication-card">
-    <div class="publication-thumb">
       <span class="badge" aria-hidden="true">ICLR 2027</span>
       <img src="/images/publications/harnessaudit.png" alt="HarnessAudit overview">
     </div>
@@ -112,6 +89,29 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
       <p class="publication-venue"><strong>ICLR 2027</strong></p>
       <p class="publication-featured"><a href="https://mp.weixin.qq.com/s/cSiVnwFO531w4ptK3Z4Viw">Featured by The Neuron and Synced (机器之心)</a></p>
       <p class="publication-authors">Chengzhi Liu*, <strong>Yichen Guo*</strong>, Yepeng Liu, Yuzhe Yang, Qianqi Yan, Xuandong Zhao, Wenyue Hua, Sheng Liu, Sharon Li, Yuheng Bu, Xin Eric Wang. (* Equal Contribution)</p>
+    </div>
+  </article>
+
+  <article class="publication-card">
+    <div class="publication-thumb">
+      <span class="badge" aria-hidden="true">NeurIPS 2026</span>
+      <img src="/images/publications/worldmemarena.png" alt="WorldMemArena overview">
+    </div>
+    <div class="publication-body">
+      <h3><a href="https://worldmemarena-mem.github.io/">WorldMemArena: Evaluating Multimodal Agent Memory Through Action&ndash;World Interaction</a></h3>
+      <div class="publication-keywords">
+        <span>Agent Memory</span>
+        <span>Multimodal Agents</span>
+      </div>
+      <div class="publication-links">
+        <a href="https://worldmemarena-mem.github.io/">Website</a>
+        <a href="https://arxiv.org/abs/2605.29341">arXiv</a>
+        <a href="https://github.com/UCSB-AI/WorldMemArena">Code</a>
+        <a href="https://huggingface.co/datasets/LCZZZZ/WorldMemArena">Dataset</a>
+      </div>
+      <p class="publication-venue"><strong>NeurIPS 2026 (Evaluations and Datasets Track)</strong></p>
+      <p class="publication-featured"><a href="https://mp.weixin.qq.com/s/7_c6DYGS4pdlg_g8zTYOeA">Featured by The Neuron and Synced (机器之心)</a></p>
+      <p class="publication-authors">Chengzhi Liu, Yuzhe Yang, Sophia Xiao Pu, Yepeng Liu, Lin Long, <strong>Yichen Guo</strong>, Nuo Chen, Zhaotian Weng, Elena Kochkina, Simerjot Kaur, Charese Smiley, Xiaomo Liu, James Zou, Sheng Liu, Yuheng Bu, Songyou Peng, Xin Eric Wang.</p>
     </div>
   </article>
 
