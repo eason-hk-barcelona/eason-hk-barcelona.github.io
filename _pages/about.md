@@ -196,7 +196,7 @@ I always welcome opportunities to collaborate and exchange ideas. If you are int
     <div class="timeline-content">
       <div class="timeline-row">
         <a class="timeline-title" href="https://nlp.cs.ucsb.edu/people.html">UCSB AI</a>
-        <span class="timeline-date">2025.10 - Present</span>
+        <span class="timeline-date">2025.10 - 2026.08</span>
       </div>
       <div class="timeline-subtitle">Research Intern</div>
       <div class="timeline-meta">Advised by <a href="https://eric-xw.github.io/">Prof. Xin (Eric) Wang</a></div>
